@@ -1,0 +1,554 @@
+{
+  "pages": 592,
+  "routes": 592,
+  "title_gt60": 332,
+  "title_empty": 0,
+  "desc_empty": 20,
+  "desc_out_140_160": 522,
+  "desc_gt160": 243,
+  "h1_not_1": 81,
+  "h1_zero": 61,
+  "jsonld_zero": 0,
+  "forms": 435,
+  "forms_pages": 435,
+  "canonical": 562,
+  "canonical_bad_target": 1,
+  "canonical_non_source_host": 0,
+  "hreflang": 11840,
+  "hreflang_bad_target": 248,
+  "anchors": 29501,
+  "anchors_bad": 2078,
+  "assets": 44216,
+  "assets_bad": 18,
+  "css_refs": 298,
+  "css_bad": 5,
+  "external_links": 307,
+  "external_domains": 21,
+  "external_top": [
+    [
+      "doi.org",
+      44
+    ],
+    [
+      "www.zjkqd.gov.cn",
+      31
+    ],
+    [
+      "www.pigen.be",
+      22
+    ],
+    [
+      "www.hebeinu.edu.cn",
+      21
+    ],
+    [
+      "startertemplatecloud.com",
+      20
+    ],
+    [
+      "www.zjk.gov.cn",
+      11
+    ],
+    [
+      "kastleloft.com",
+      11
+    ],
+    [
+      "www.gsxt.gov.cn",
+      11
+    ],
+    [
+      "www.qcc.com",
+      11
+    ],
+    [
+      "syzx.hebeinu.edu.cn",
+      11
+    ],
+    [
+      "www.nature.com",
+      11
+    ],
+    [
+      "avian2.animalgenetics.com",
+      11
+    ],
+    [
+      "www.dnabird.com",
+      11
+    ],
+    [
+      "www.fao.org",
+      11
+    ],
+    [
+      "www.ncbi.nlm.nih.gov",
+      10
+    ]
+  ],
+  "orphans": 0,
+  "unreachable": 0,
+  "click_depth": {},
+  "by_lang": {
+    "de-DE": {
+      "pages": 84,
+      "length_median": 6480,
+      "words_median": 789,
+      "cjk_median": 0,
+      "forms": 65,
+      "title_gt60": 61,
+      "desc_empty": 2
+    },
+    "en-US": {
+      "pages": 64,
+      "length_median": 5476,
+      "words_median": 804,
+      "cjk_median": 0,
+      "forms": 46,
+      "title_gt60": 35,
+      "desc_empty": 2
+    },
+    "es-ES": {
+      "pages": 59,
+      "length_median": 6755,
+      "words_median": 1042,
+      "cjk_median": 0,
+      "forms": 44,
+      "title_gt60": 47,
+      "desc_empty": 2
+    },
+    "fr-FR": {
+      "pages": 55,
+      "length_median": 6770,
+      "words_median": 1061,
+      "cjk_median": 0,
+      "forms": 40,
+      "title_gt60": 41,
+      "desc_empty": 2
+    },
+    "it-IT": {
+      "pages": 55,
+      "length_median": 6756,
+      "words_median": 1000,
+      "cjk_median": 0,
+      "forms": 40,
+      "title_gt60": 43,
+      "desc_empty": 2
+    },
+    "ja": {
+      "pages": 55,
+      "length_median": 2719,
+      "words_median": 290,
+      "cjk_median": 1797,
+      "forms": 40,
+      "title_gt60": 8,
+      "desc_empty": 2
+    },
+    "ko-KR": {
+      "pages": 55,
+      "length_median": 3050,
+      "words_median": 695,
+      "cjk_median": 1708,
+      "forms": 40,
+      "title_gt60": 12,
+      "desc_empty": 2
+    },
+    "pt-BR": {
+      "pages": 55,
+      "length_median": 6409,
+      "words_median": 994,
+      "cjk_median": 0,
+      "forms": 40,
+      "title_gt60": 42,
+      "desc_empty": 2
+    },
+    "ru-RU": {
+      "pages": 55,
+      "length_median": 6417,
+      "words_median": 822,
+      "cjk_median": 0,
+      "forms": 40,
+      "title_gt60": 38,
+      "desc_empty": 2
+    },
+    "zh-TW": {
+      "pages": 55,
+      "length_median": 2283,
+      "words_median": 347,
+      "cjk_median": 1284,
+      "forms": 40,
+      "title_gt60": 5,
+      "desc_empty": 2
+    }
+  },
+  "title_dups": [
+    [
+      "Pigeon Circovirus (PiCV) DNA Test Kit For qPCR 50T / 100T - SENO Bird DNA Test",
+      3
+    ],
+    [
+      "Contact - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "Cart - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "Pigeon Trichomonas gallinae (PiTG) 50/100T Nucleic Acid Detection Kit - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "Bird Gender DNA Testing Blog - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "Parrot Beak and Feather Disease Virus Nucleic Acid Test PBFDV Kit - SENO Bird DNA Test",
+      3
+    ],
+    [
+      "HTML Sitemap - SENO Bird DNA Test",
+      3
+    ],
+    [
+      "Bird DNA Testing Services and Kits for Sale",
+      2
+    ],
+    [
+      "SENO Bird Gender Testing Services $3.00/One Bird - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "장바구니 - SENO 조류 DNA 검사",
+      2
+    ],
+    [
+      "Корзина - ДНК-тест птиц SENO",
+      2
+    ],
+    [
+      "購物車 - SENO 鳥類 DNA 測試",
+      2
+    ],
+    [
+      "Carrello - Test del DNA degli uccelli SENO",
+      2
+    ],
+    [
+      "Carrinho - Teste de DNA para aves SENO",
+      2
+    ],
+    [
+      "Panier - SENO Bird DNA Test",
+      2
+    ],
+    [
+      "Kit de prueba de la gripe aviar (virus del subtipo H1N1) Kit de detección PCR en tiempo real - Prueba de ADN de aves SENO",
+      2
+    ],
+    [
+      "Un pájaro que necesita una prueba de ADN para averiguar su sexo - Todo lo que hay que saber - Prueba de ADN para pájaros SENO",
+      2
+    ],
+    [
+      "Cesta - Prueba de ADN de aves SENO",
+      2
+    ],
+    [
+      "Kit de prueba de sexo para aves (prueba PCR) 48T/96T - Prueba de ADN para aves SENO",
+      2
+    ],
+    [
+      "Certificado de ADN de aves - Laboratorio de análisis de aves SENO - Prueba de ADN de aves SENO",
+      2
+    ]
+  ],
+  "desc_dups": [
+    [
+      "You may be interested in… Your cart is currently empty! New in store",
+      2
+    ],
+    [
+      "Welcome to the Bird Gender DNA Testing Blog Collection – your go-to resource for science-based, reliable, and easy-to-understand content about avian gender identification. Whether you're a bird breeder, pet bird owner, or avian enthusiast, our blog offers expert insights into how DNA-based bird gender testing works, sample collection tips, turnaround time, and real-world case studies. Explore articles comparing traditional vs DNA testing methods, learn how to collect feather or eggshell samples correctly, and discover the benefits of accurate bird gender identification for breeding, care, and research. Stay informed, save time, and make better decisions with our trusted bird DNA testing guides.",
+      2
+    ],
+    [
+      "Looking for a bird DNA testing kit that’s fast, reliable, and easy to use? We offer a full line of avian DNA testing kits for bird breeders, pet owners, aviculturists, and research labs. Whether you're sexing a baby parrot or checking for diseases in your pigeon loft, our DNA test kits deliver accurate results with minimal effort.",
+      2
+    ],
+    [
+      "On the morning of March 16, 2022, a delegation led by Li Pinjun, Vice Chairman of the Municipal CPPCC and Chairman of the Zhangjiakou Municipal Committee of",
+      2
+    ],
+    [
+      "관심이 있으실 수 있습니다... 현재 장바구니가 비어 있습니다! 새로운 상품",
+      2
+    ],
+    [
+      "Возможно, вас заинтересует... Ваша корзина сейчас пуста! Новинки в магазине",
+      2
+    ],
+    [
+      "您可能有興趣... 您的購物車目前是空的！店內新品",
+      2
+    ],
+    [
+      "Potresti essere interessato a... Il tuo carrello è attualmente vuoto! Novità in negozio",
+      2
+    ],
+    [
+      "Você pode estar interessado em... Seu carrinho está vazio no momento! Novidades na loja",
+      2
+    ],
+    [
+      "Vous pourriez être intéressé par... Votre panier est actuellement vide ! Nouveau dans le magasin",
+      2
+    ],
+    [
+      "Nombre del producto (EN): Avian Influenza Test KitPackage Size: 50 testsPrice: Contacte con VentasAlmacenamiento: Transportar a baja temperatura; almacenar a -20°C, válido durante 12",
+      2
+    ],
+    [
+      "por qué algunas aves necesitan una prueba de ADN para averiguar su sexo, cómo funciona el proceso y por qué es el método más fiable utilizado por criadores de aves, propietarios de mascotas y conservacionistas de todo el mundo.",
+      2
+    ],
+    [
+      "Quizás le interese... ¡Su cesta está vacía! Nuevo en la tienda",
+      2
+    ],
+    [
+      "El kit de prueba de sexo de aves (prueba PCR) es una herramienta profesional y fiable para identificar el sexo de las aves mediante el ADN extraído. kit de prueba de ADN de sexo de aves, kit de prueba PCR de aves, prueba de ADN de loros, prueba de sexo de palomas, kit de prueba PCR de aves, prueba de ADN de aves no invasiva",
+      2
+    ],
+    [
+      "El Certificado de ADN de aves es un servicio de verificación de identidad validado científicamente que ofrece el laboratorio de pruebas de ADN de aves SENO. Mediante el análisis de marcadores de ADN específicos",
+      2
+    ],
+    [
+      "ご興味のある方は... カートは現在空です！新着情報",
+      2
+    ],
+    [
+      "Das könnte Sie interessieren... Ihr Warenkorb ist derzeit leer! Neu auf Lager",
+      2
+    ],
+    [
+      "Der DNA-Test für die Flugfähigkeit von Brieftauben Dieser Test ist ein fluoreszierender PCR-Nachweis, der auf 8 genetische Loci bei Brieftauben abzielt. Diese 8 genetischen Loci bestimmen die angeborene Flugfähigkeit der Taube. Durch die Durchführung eines DNA-Tests für die Flugfähigkeit der Taube können Sie ihre Stärken und Schwächen verstehen. Dieser Test kann eine wissenschaftliche Grundlage dafür liefern, wie Sie die Wettflüge, das Training und die Zucht Ihrer Tauben gestalten können. Der Test ist einfach, schnell und sehr genau. Unseren Rückmeldungen zufolge kann die durchschnittliche Gewinnrate der nach dem Test ausgewählten Tauben um etwa 5% gesteigert werden.",
+      2
+    ],
+    [
+      "Das Pigeon Circovirus (PiCV) DNA Test Kit ist ein spezialisiertes molekulares Diagnoseinstrument auf qPCR-Basis zum Nachweis von PiCV, einer der Hauptursachen für Jungtaubenkrankheiten",
+      2
+    ],
+    [
+      "(Bekanntmachung Nr. 17, 2025)",
+      2
+    ]
+  ],
+  "canonical_mismatch": [
+    [
+      "/es/avian-influenza-test-kit",
+      "https://birdstesting.com/es/kit-de-prueba-de-la-gripe-aviar/"
+    ],
+    [
+      "/es/a-bird-that-needs-a-dna-test-to-find-gender-everything-you-need-to-know",
+      "https://birdstesting.com/es/un-pajaro-que-necesita-una-prueba-de-adn-para-conocer-su-sexo-todo-lo-que-necesitas-saber/"
+    ],
+    [
+      "/es/bird-dna-certificate-seno-birds-testing-lab",
+      "https://birdstesting.com/es/certificado-de-adn-de-aves-seno-birds-testing-lab/"
+    ],
+    [
+      "/es/bird-gender-test-kit-pcr-test-48t-96t",
+      "https://birdstesting.com/es/kit-de-prueba-de-genero-para-aves-prueba-pcr-48t-96t/"
+    ],
+    [
+      "/de/racing-pigeon-flying-ability-dna-test",
+      "https://birdstesting.com/de/brieftaube-flugfahigkeit-dna-test/"
+    ],
+    [
+      "/de/pigeon-circovirus-picv-dna-test-kit",
+      "https://birdstesting.com/de/taubenzirkovirus-picv-dna-test-kit/"
+    ],
+    [
+      "/de/public-announcement-on-class-i-medical-device-manufacturing-filing-labeling",
+      "https://birdstesting.com/de/offentliche-bekanntmachung-uber-die-kennzeichnung-von-herstellungsunterlagen-fur-medizinprodukte-der-klasse-i/"
+    ],
+    [
+      "/de/the-ldha-gene-in-racing-pigeons-the-role-in-performance",
+      "https://birdstesting.com/de/das-ldha-gen-bei-renntauben-die-rolle-fur-die-leistung/"
+    ],
+    [
+      "/de/pigeon-pox-virus-pipv-nucleic-acid-detection-kit",
+      "https://birdstesting.com/de/taubenpockenvirus-pipv-nukleinsaure-nachweiskit/"
+    ],
+    [
+      "/de/use-the-parrot-gender-test-kit-for-others",
+      "https://birdstesting.com/de/das-papageiengeschlechtstestkit-fur-andere-verwenden/"
+    ],
+    [
+      "/de/the-cry1-gene-in-racing-pigeons-how-it-shapes-navigation-and-performance",
+      "https://birdstesting.com/de/das-cry1-gen-bei-brieftauben-wie-es-navigation-und-leistung-beeinflusst/"
+    ],
+    [
+      "/de/pigeon-c-albicans-pica-dna-test-kit",
+      "https://birdstesting.com/de/taube-c-albicans-pica-dna-test-kit/"
+    ],
+    [
+      "/de/report-on-the-industry-academia-research-collaboration-visit-conducted-by-the-life-sciences-research-center",
+      "https://birdstesting.com/de/bericht-uber-den-besuch-des-forschungszentrums-fur-biowissenschaften-zur-zusammenarbeit-zwischen-industrie-und-akademikern/"
+    ],
+    [
+      "/de/pigeon-paramyxovirus-test-kit",
+      "https://birdstesting.com/de/tauben-paramyxovirus-testkit/"
+    ],
+    [
+      "/de/pigeon-trichomonas-gallinae-pitg-test-kit",
+      "https://birdstesting.com/de/taube-trichomonas-gallinae-pitg-test-kit/"
+    ],
+    [
+      "/de/report-on-the-joint-establishment-of-the-zhangjiakou-key-laboratory-of-genetic-testing-by-the-life-sciences-research-center-and-zhangjiakou-seno-biotechnology-co-ltd",
+      "https://birdstesting.com/de/bericht-uber-die-gemeinsame-einrichtung-des-schlussellabors-fur-genetische-tests-in-zhangjiakou-durch-das-forschungszentrum-fur-biowissenschaften-und-die-zhangjiakou-seno-biotechnology-co-ltd/"
+    ],
+    [
+      "/de/pigeon-adenovirus-piadv-dna-test-kit-pcr-ung-50t-100t",
+      "https://birdstesting.com/de/taube-adenovirus-piadv-dna-test-kit-pcr-ung-50t-100t/"
+    ],
+    [
+      "/de/the-mstn-gene-in-racing-pigeons",
+      "https://birdstesting.com/de/das-mstn-gen-bei-brieftauben/"
+    ],
+    [
+      "/de/pbfdv-kit",
+      "https://birdstesting.com/de/pbfdv-bausatz/"
+    ],
+    [
+      "/de/report-on-seno-biotechnology-co-ltd-officially-settling-in-the-chuangba-park-of-the-airport-economic-development-zone",
+      "https://birdstesting.com/de/bericht-uber-die-offizielle-ansiedlung-der-seno-biotechnology-co-ltd-im-chuangba-park-der-flughafen-wirtschaftsentwicklungszone/"
+    ]
+  ],
+  "bad_samples": [
+    [
+      "/my-account",
+      "https://birdstesting.com/my-account/lost-password/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/fr/nouvelles-de-lentreprise/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/it/notizie-sullazienda/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/zh/%e5%85%ac%e5%8f%b8%e6%96%b0%e8%81%9e/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/es/noticias-de-empresa/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/ko/%ed%9a%8c%ec%82%ac-%ec%86%8c%ec%8b%9d/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/ja/%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%b9/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/pt/noticias-da-empresa/"
+    ],
+    [
+      "/company-news",
+      "https://birdstesting.com/ru/%d0%bd%d0%be%d0%b2%d0%be%d1%81%d1%82%d0%b8-%d0%ba%d0%be%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/about-bird-gender-test/page/2/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/about-bird-gender-test/page/2/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/fr/sur-le-test-du-sexe-de-loiseau/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/it/sul-test-del-sesso-degli-uccelli/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/zh/%e9%97%9c%e6%96%bc%e9%b3%a5%e9%a1%9e%e6%80%a7%e5%88%a5%e6%b8%ac%e8%a9%a6/"
+    ],
+    [
+      "/about-bird-gender-test",
+      "https://birdstesting.com/es/sobre-la-prueba-del-sexo-de-las-aves/"
+    ]
+  ],
+  "asset_bad_samples": [
+    [
+      "/ja/レース鳩におけるdrd4-7r遺伝子",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/レース鳩におけるdrd4-7r遺伝子",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥のdna鑑定書とは何か？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥のdna鑑定書とは何か？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/オウムのdna鑑定",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/オウムのdna鑑定",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥の性別の見分け方？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥の性別の見分け方？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/性別を知るためにdna検査が必要な鳥-知っておくべ",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/性別を知るためにdna検査が必要な鳥-知っておくべ",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥のdna検査はいくらかかるのか？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/鳥のdna検査はいくらかかるのか？",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/レース鳩におけるmstn遺伝子",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/レース鳩におけるmstn遺伝子",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ],
+    [
+      "/ja/レース鳩におけるfカー遺伝子",
+      "/wp-content/uploads/2025/06/How-to-Tell-the-Gender-of-a-Bird？"
+    ]
+  ]
+}
