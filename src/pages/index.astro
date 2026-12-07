@@ -1,8 +1,15 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
+import PageLayout from '../layouts/PageLayout.astro';
+import { splitPage } from '../lib/split-page';
 
-const html = fs.readFileSync(path.join(process.cwd(), 'src/html/home.html'), 'utf8');
+const file = 'home.html';
+const source = fs.readFileSync(path.join(process.cwd(), 'src/html', file), 'utf8');
+const parts = splitPage(source);
+const { mainHtml, ...layoutParts } = parts;
 ---
 
-<Fragment set:html={html} />
+<PageLayout {...layoutParts}>
+  <Fragment set:html={mainHtml} />
+</PageLayout>

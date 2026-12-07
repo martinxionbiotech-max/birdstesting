@@ -1,62 +1,77 @@
-# Bird Testing — static mirror
+# Bird Testing — Astro site
 
-Static mirror of the public WordPress site **https://birdstesting.com/**.
+An Astro rebuild of the public **https://birdstesting.com/** WordPress site.
+The original Kadence layout, header/navigation, footer, typography, spacing,
+responsive behavior and content are preserved, but the page shell is now split
+into Astro layout regions instead of rendering one raw HTML document.
 
-This repository preserves the published page HTML, its original URL paths, the
-Kadence/WordPress/WooCommerce markup, and the same-origin CSS, JavaScript,
-images and fonts required to render it. It is an archival/migration copy, not a
-WordPress runtime: the source site remains the authority for orders, forms,
-accounts and live content.
+## Routes
 
-## What is included
+- **592 published routes**
+  - 550 URLs from the three Rank Math sitemaps (`post`, `page`, `product`)
+  - 42 additional root-level service, brand, company-news and pagination pages
+    discovered by following same-origin links
+- **10 languages**: English, French, German, Italian, Chinese, Spanish, Korean,
+  Japanese, Portuguese and Russian.
+- Legacy language-prefixed URLs that redirect to a translated canonical page
+  stay as absolute `birdstesting.com` links; they are not duplicated.
 
-- Every URL in the three Rank Math sitemaps (`post`, `page`, `product`):
-  **550 routes**.
-- **42 additional published routes** discovered by following same-origin links
-  (root-level service, brand, company-news and pagination pages): **592 routes**
-  total.
-- **10 published languages**: English, French, German, Italian, Chinese,
-  Spanish, Korean, Japanese, Portuguese and Russian.
-- Full source HTML per route, with links to mirrored pages rewritten
-  root-relative and same-origin assets mirrored under `public/`. Links to legacy
-  language aliases or non-mirrored endpoints remain absolute `birdstesting.com`
-  URLs so they do not become local 404s.
-- `canonical` and `hreflang` links remain absolute to the source domain.
-- Source `robots.txt` and both `sitemap-index.xml` / `sitemap_index.xml` names.
+## Architecture
 
-Coverage and source-level defects are recorded in `docs/AUDIT.md`.
+```text
+src/html/                 592 source documents (content source)
+src/data/pages.json       route manifest
+src/lib/split-page.ts     splits a document into head/header/main/footer/tail
+src/layouts/PageLayout.astro
+src/pages/index.astro
+src/pages/[...slug].astro
+public/                   mirrored CSS, JS, images and fonts
+```
+
+The source `<head>` (title, description, canonical, hreflang, Open Graph,
+JSON-LD and CSS), header, footer and body scripts are retained. `PageLayout`
+renders those regions around the Astro page slot; no copy is rewritten.
 
 ## Build
 
 ```bash
 npm ci
 npm run build
+npm run verify:site
 npm run preview
 ```
 
-Output: `dist/`.
+`npm run verify:site` checks all 592 routes, the sitemap, required layout
+regions, unchanged normalized `<main>` text, local page links and local assets.
 
-## Pipeline
+## Cloudflare Pages
 
-1. `raw/urls.txt` — the union of the three public sitemaps plus the 42 extra
-   root-level routes discovered by the crawler.
-2. `scripts/fetch_all.py` — fetch each HTML document into `raw/html/`.
-3. `scripts/crawl_missing.py` — discover linked same-origin HTML routes not in
-   the sitemaps and fetch them.
-4. `scripts/extract.py` — copy/rewrite HTML, download same-origin assets into
-   `public/`, and write `src/data/pages.json`.
-5. `src/pages/index.astro` and `src/pages/[...slug].astro` — render the mirrored
-   documents at their original routes.
+Use a Git-connected Pages project with:
 
-The raw fetch/crawl files stay in `raw/` and are not committed; the generated
-`src/html/`, `public/` assets and `pages.json` are.
+| Setting | Value |
+|---|---|
+| Framework preset | Astro |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
+| Node.js version | 22 (`.nvmrc`) |
+| Environment variables | none required |
+
+`public/_headers` adds conservative security/cache headers without a CSP, so
+the original inline scripts continue to work. The build is fully static; there
+are no Functions, no database and no form handler.
+
+If the site moves to a different production hostname, update `site` in
+`astro.config.mjs` and the source canonical/hreflang URLs before indexing;
+otherwise the source `birdstesting.com` URLs remain authoritative.
 
 ## Static limits
 
 - WordPress forms, WooCommerce cart/checkout, account pages and REST endpoints
-  are not reimplemented. Their source markup may remain, but the mirror has no
-  server-side handler.
-- The source is a separate WordPress installation. This repository does not
-  contain credentials, private drafts, customer data or order data.
-- If this mirror is published on another hostname, set `site` in
-  `astro.config.mjs` and review `robots.txt` / canonical URLs before indexing.
+  are preserved as source markup but are not reimplemented.
+- No customer, order or private-draft data is included.
+- Source SEO defects (for example missing descriptions or duplicate H1s) are
+  preserved because this is a layout rebuild, not an editorial rewrite.
+- The original image reference that lacked its extension is mapped to the
+  existing `.jpg`; no image was invented.
+
+See `docs/AUDIT.md` for coverage and source-level defects.

@@ -2,6 +2,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import pages from '../data/pages.json';
+import PageLayout from '../layouts/PageLayout.astro';
+import { splitPage } from '../lib/split-page';
 
 export function getStaticPaths() {
   return pages
@@ -13,7 +15,11 @@ export function getStaticPaths() {
 }
 
 const { file } = Astro.props;
-const html = fs.readFileSync(path.join(process.cwd(), 'src/html', file), 'utf8');
+const source = fs.readFileSync(path.join(process.cwd(), 'src/html', file), 'utf8');
+const parts = splitPage(source);
+const { mainHtml, ...layoutParts } = parts;
 ---
 
-<Fragment set:html={html} />
+<PageLayout {...layoutParts}>
+  <Fragment set:html={mainHtml} />
+</PageLayout>

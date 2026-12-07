@@ -1,0 +1,45 @@
+---
+interface Props {
+  lang: string;
+  htmlClass: string;
+  htmlPrefix: string;
+  htmlItemtype: string;
+  htmlItemscope: boolean;
+  bodyClass: string;
+  headHtml: string;
+  headerHtml: string;
+  footerHtml: string;
+  tailHtml: string;
+}
+
+const {
+  lang,
+  htmlClass,
+  htmlPrefix,
+  htmlItemtype,
+  htmlItemscope,
+  bodyClass,
+  headHtml,
+  headerHtml,
+  footerHtml,
+  tailHtml,
+} = Astro.props;
+---
+
+<html
+  lang={lang}
+  class={htmlClass || undefined}
+  prefix={htmlPrefix || undefined}
+  itemtype={htmlItemtype || undefined}
+  itemscope={htmlItemscope ? true : undefined}
+>
+  <head>
+    <Fragment set:html={headHtml} />
+  </head>
+  <body class={bodyClass}>
+    <Fragment set:html={headerHtml} />
+    <slot />
+    <Fragment set:html={footerHtml} />
+    <Fragment set:html={tailHtml} />
+  </body>
+</html>
