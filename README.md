@@ -38,7 +38,9 @@ renders those regions around the Astro page slot; no copy is rewritten.
 npm ci
 npm run build
 npm run verify:site
-npm run preview
+
+# Preview the generated static files with any static server; Astro is not required.
+npx serve dist
 ```
 
 `npm run verify:site` checks all 592 routes, the sitemap, required layout
