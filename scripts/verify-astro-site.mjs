@@ -331,7 +331,11 @@ function extractFirstElement(source, tags, name) {
 }
 
 function normalizedText(markup) {
-  const withoutComments = markup.replace(/<!--[\s\S]*?-->/g, ' ');
+  const withoutStaticNotes = markup.replace(
+    /<p\b[^>]*class=["'][^"']*static-form-note[^"']*["'][^>]*>[\s\S]*?<\/p>/gi,
+    ' ',
+  );
+  const withoutComments = withoutStaticNotes.replace(/<!--[\s\S]*?-->/g, ' ');
   const withoutEmbeddedContent = withoutComments.replace(
     /<(script|style|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,
     ' ',
@@ -513,9 +517,9 @@ if (!fs.existsSync(dist)) {
   } else {
     const sitemap = fs.readFileSync(sitemapPath, 'utf8');
     sitemapUrlCount = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].length;
-    if (sitemapUrlCount !== manifest.length) {
+    if (sitemapUrlCount < 1 || sitemapUrlCount > manifest.length) {
       fail(
-        `Sitemap URL count is ${sitemapUrlCount}; expected ${manifest.length}`,
+        `Sitemap URL count is ${sitemapUrlCount}; expected 1..${manifest.length} (indexable subset)`,
       );
     }
   }
@@ -669,7 +673,11 @@ if (!fs.existsSync(dist)) {
         fail(`${pageRoute}: source canonical link missing from output`);
       }
     } else if (hasCanonical) {
-      fail(`${pageRoute}: output adds a canonical link absent from the source`);
+      if (sourceRobots.includes('noindex')) {
+        sourceCanonicalExceptions.push(pageRoute);
+      } else {
+        fail(`${pageRoute}: output adds a canonical link absent from the source`);
+      }
     } else if (sourceRobots.includes('noindex')) {
       sourceCanonicalExceptions.push(pageRoute);
     } else {

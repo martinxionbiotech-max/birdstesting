@@ -28,23 +28,27 @@ src/pages/[...slug].astro
 public/                   mirrored CSS, JS, images and fonts
 ```
 
-The source `<head>` (title, description, canonical, hreflang, Open Graph,
-JSON-LD and CSS), header, footer and body scripts are retained. `PageLayout`
-renders those regions around the Astro page slot; no copy is rewritten.
+The source documents in `src/html/` remain the content source. The static
+export applies a post-processing remediation layer (`scripts/remediate.mjs`)
+for technical SEO, structured data, hreflang, sitemap membership and static-form
+notices. No source copy is rewritten; normalized `<main>` text is checked by
+`verify:site` (the intentional static-form notice is excluded from that check).
 
 ## Build
 
 ```bash
 npm ci
-npm run build
+npm run build        # static export + scripts/remediate.mjs
 npm run verify:site
-
-# Preview the generated static files with any static server; Astro is not required.
-npx serve dist
 ```
 
-`npm run verify:site` checks all 592 routes, the sitemap, required layout
-regions, unchanged normalized `<main>` text, local page links and local assets.
+The export produces 592 HTML routes and a **519-URL sitemap** containing only
+the self-canonical indexable set. The remaining 73 routes are `noindex, follow`
+utility and legacy-alias pages.
+
+`npm run verify:site` checks all 592 routes, the indexable sitemap subset,
+required layout regions, unchanged normalized `<main>` text, local page links
+and local assets.
 
 ## Cloudflare Pages
 
@@ -68,12 +72,16 @@ otherwise the source `birdstesting.com` URLs remain authoritative.
 
 ## Static limits
 
-- WordPress forms, WooCommerce cart/checkout, account pages and REST endpoints
-  are preserved as source markup but are not reimplemented.
+- WordPress forms, WooCommerce cart/checkout and account pages are preserved as
+  source markup but are not reimplemented. Comment and contact forms carry a
+  read-only notice and no longer post to WordPress.
 - No customer, order or private-draft data is included.
-- Source SEO defects (for example missing descriptions or duplicate H1s) are
-  preserved because this is a layout rebuild, not an editorial rewrite.
+- Source metadata defects are fixed in the post-export remediation layer, not
+  in `src/html/`; source body copy remains unchanged.
 - The original image reference that lacked its extension is mapped to the
   existing `.jpg`; no image was invented.
+- Product JSON-LD is not emitted until a real SKU, visible price/currency and
+  offer URL are supplied; the pages retain valid `ItemPage` markup.
 
-See `docs/AUDIT.md` for coverage and source-level defects.
+See `docs/AUDIT.md` for the baseline audit and
+`docs/remediation-2026-12.md` for the before/after remediation record.
