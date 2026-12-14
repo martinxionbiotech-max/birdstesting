@@ -20,7 +20,7 @@ The design brief and token specification are in `docs/design-brief.md`.
 | `theme/site.css` | Complete visual system, scoped to existing Kadence/WooCommerce classes |
 | `theme/theme.js` | Missing static-export interactions: mobile drawer, FAQ accordion, lazy-image fallback, header scroll state |
 | `scripts/inject-theme.mjs` | Idempotent `</head>` injection + `dist/theme/` asset copy; adds `seno-theme` and `page-404` body classes |
-| `package.json` | `postbuild` now runs the injector after the existing static/SEO build |
+| `package.json` | `npm run build` now runs the injector after the existing static/SEO build |
 
 The injector adds only a font stylesheet, `site.css`, `theme.js`, and body class
 names. The existing SEO remediation layer runs first; the theme layer does not
