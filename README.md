@@ -50,6 +50,20 @@ utility and legacy-alias pages.
 required layout regions, unchanged normalized `<main>` text, local page links
 and local assets.
 
+## Visual layer
+
+The site keeps its Kadence markup and adds a separate visual layer:
+
+- `theme/site.css` — palette, typography, cards, product stage, article rhythm,
+  footer, mobile rules.
+- `theme/theme.js` — the two interactions missing from the static export:
+  mobile drawer and FAQ accordion; plus lazy-image fallback.
+- `scripts/inject-theme.mjs` — idempotent head injection and asset copy, run from
+  `postbuild` after the SEO remediation.
+
+No content, image, link or URL is edited. See
+`docs/visual-redesign.md` for the QA matrix and rollback tag.
+
 ## Cloudflare Pages
 
 Use a Git-connected Pages project with:

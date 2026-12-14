@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-static.mjs && node scripts/remediate.mjs",
-    "postbuild": "node scripts/postbuild.mjs",
+    "postbuild": "node scripts/postbuild.mjs && node scripts/inject-theme.mjs",
     "verify:site": "node scripts/verify-astro-site.mjs"
   },
   "engines": {
