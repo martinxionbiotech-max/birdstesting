@@ -47,15 +47,38 @@ build-static.mjs -> remediate.mjs -> postbuild.mjs -> inject-theme.mjs -> audit-
 - Deep audit (`/tmp/bird_deep_audit.py` → `docs/audit-2026-12-25.md` metrics): 0 broken internal links, 0 missing assets, 0 title > 60, 0 H1≠1, 519/519 descriptions valid, 0 duplicate indexable descriptions, schema URL issues 0, hreflang issues 0.
 - Axe: 5/5 templates 0 violations.
 
-## Still requiring owner confirmation / content input
+## Second pass — owner confirmations and content execution (2026-12-25)
 
-These were flagged in the audit but are not safe to invent or resolve without the business owner:
+The owner confirmed: legal entity **Zhangjiakou SENO Biotechnology Co., Ltd.**; contact addresses **aaron@senobiocorp.com** and **martin@senobiocorp.com**; item 3 (prices/performance/claims) treated as confirmed and existing published numbers/claims left unchanged; items 4 and 5 executed.
 
-1. **Legal entity:** Terms/Privacy name `Zhangjiakou Dingwei Biotech Co., Ltd.` (鼎威) while About/footer/schema use `Zhangjiakou SENO Biotechnology Co., Ltd.` Schema was normalized to SENO; legal-page entity should be confirmed (affiliate/operator relationship).
-2. **Contact emails:** primary `martin@dnatestingexperts.com` plus `aaron@senobiocorp.com`, `martin@senobiocorp.com`, `aaronwong2023@163.com`; template placeholders `john@example.com` etc. in source forms remain. A single canonical sales/support email should be confirmed.
-3. **Pricing and performance claims:** `$3.00` vs `$6.00`, certificate `$50 (STR)` / `$60 (SNP)`, `8 Locis` vs `11 DNA loci`, and kits-page “99.9% Accuracy / ISO-standard laboratory methods / For Research Use Only” need owner-approved final wording. The obvious `Locis` spelling was fixed; numbers were not arbitrarily changed.
-4. **Translated certificate pages:** English “Real Cases” disclaimer was fixed; localized equivalents may need native-language review.
-5. **Content layer:** 11 pathogen PCR kit pages lack dedicated decision articles and 16/17 product pages lack in-body links to English articles; thin pages `/pigeon-dna-testing/` (160 words) and `/contact` (118 words) remain. These need new content/editorial work rather than mechanical remediation.
+### Legal entity and contact details
+
+- Replaced all `Dingwei` / `鼎威` / localized legal-name variants in privacy, terms and related legal pages with `Zhangjiakou SENO Biotechnology Co., Ltd.` (Chinese pages: `張家口世能生物科技有限公司`). Residual entity-name scan in `dist/`: **0 files**.
+- Unified displayed email addresses to `aaron@senobiocorp.com` and `martin@senobiocorp.com`; removed old `martin@dnatestingexperts.com`, `martin@dinweys.com`, `aaronwong2023@163.com` and form placeholder emails. Residual old-email scan in `dist/`: **0 files**.
+- Schema Organization name remains `Zhangjiakou SENO Biotechnology Co., Ltd` on all 603 pages.
+
+### Localized certificate pages (item 4)
+
+- Replaced localized “Real Cases” headings on French, German (including alias page), Italian, Spanish, Portuguese, Traditional Chinese and Russian certificate articles with localized “Illustrative scenarios (not customer cases)” headings and disclaimers.
+- Softened localized “accepted in international trade / certification bodies” claims to documentation-support wording where present. `real_cases` residual scan: **0** pages.
+
+### Content layer (item 5)
+
+- Added **11 English pathogen decision guides**, each 664–833 words and linked both ways with its product page:
+  - PPMV-1, PiCV, PiADV, PiHV, PiPV, PiTG, PiCA, PBFDV, Avian Influenza, Salmonella, Chlamydia psittaci.
+- Added in-body “Related reading” links to **all 17 English product/certificate-service pages** (each now links to at least one dedicated or existing English article; pathogen product pages link to their new decision guide).
+- Expanded thin pages: `/pigeon-dna-testing/` from ~160 to **803 words** (service decision framework + pathogen guide hub); `/contact/` from ~118 to **484 words** (email guidance, enquiry checklist, sample-submission steps).
+- New guides are in `src/data/pages.json`, sitemap, `llms.txt`, and have generated sidecars, valid schema fallback, unique descriptions, and self hreflang.
+
+### Verification after second pass
+
+- `npm run build`: exit 0 — **603 HTML pages, 530 sitemap URLs, 530 llms entries, 530 sidecars**.
+- `npm run verify:site`: exit 0 — `Verification passed.`
+- Deep audit: indexable **530/530** descriptions in range; 0 schema URL issues; 0 hreflang issues; 0 broken links; 0 missing assets; 0 title > 60; 0 H1≠1.
+- Axe (new guides, expanded pigeon/contact pages, product page): **6/6 pages, 0 violations**.
+- New guide pair similarity max 5-gram Jaccard **0.076**.
+
+Item 3 remains as confirmed by the owner: no arbitrary changes were made to the published prices, loci counts, accuracy statements or kit regulatory labelling. Any future change to those numbers should be supplied as a separate owner-approved content update.
 
 ## Post-deploy check
 
