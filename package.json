@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/build-static.mjs && node scripts/remediate.mjs && node scripts/postbuild.mjs && node scripts/inject-theme.mjs",
+    "build": "node scripts/build-static.mjs && node scripts/remediate.mjs && node scripts/postbuild.mjs && node scripts/inject-theme.mjs && node scripts/audit-fixes.mjs",
     "postbuild": "node scripts/postbuild.mjs",
     "verify:site": "node scripts/verify-astro-site.mjs"
   },

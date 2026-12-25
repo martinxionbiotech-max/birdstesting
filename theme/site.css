@@ -3372,3 +3372,9 @@ body.page-id-43 .kt-blocks-accordion-header.kt-accordion-panel-active .kt-blocks
     width: 42%;
   }
 }
+
+/* Audit fixes: readable product taxonomy links and stable meta text colours. */
+body.single-product .entry-summary .posted_in,
+body.single-product .entry-summary .posted_in a {
+  color: #42544a !important;
+}

@@ -60,6 +60,9 @@ The site keeps its Kadence markup and adds a separate visual layer:
   mobile drawer and FAQ accordion; plus lazy-image fallback.
 - `scripts/inject-theme.mjs` — idempotent head injection and asset copy, called by
   `npm run build` after the SEO remediation.
+- `scripts/audit-fixes.mjs` — final idempotent audit layer: description/schema/OG
+  cleanup, percent-encoding normalization, sidecars/llms rebuild and accessibility
+  fixes. See `docs/remediation-2026-12-25.md`.
 
 No content, image, link or URL is edited. See
 `docs/visual-redesign.md` for the QA matrix and rollback tag.
@@ -90,8 +93,10 @@ otherwise the source `birdstesting.com` URLs remain authoritative.
   source markup but are not reimplemented. Comment and contact forms carry a
   read-only notice and no longer post to WordPress.
 - No customer, order or private-draft data is included.
-- Source metadata defects are fixed in the post-export remediation layer, not
-  in `src/html/`; source body copy remains unchanged.
+- Metadata and accessibility defects are fixed in the post-export remediation
+  layer. A small set of visible source defects (placeholder citation, tracking
+  parameters, certificate disclaimer/claims, typos) was corrected in `src/html/`
+  and is documented in `docs/remediation-2026-12-25.md`.
 - The original image reference that lacked its extension is mapped to the
   existing `.jpg`; no image was invented.
 - Product JSON-LD is not emitted until a real SKU, visible price/currency and
